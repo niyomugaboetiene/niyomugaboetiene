@@ -1,7 +1,7 @@
 # 👋 Hello, I'm Etiene Niyomugabo
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Machine+Learning+Enthusiast;Deep+Learning+Engineer;Full+Stack+Developer;Software+Engineer;AI+%26+Technology+Explorer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Machine+Learning+Engineer;Deep+Learning+Engineer;Full+Stack+Engineer;Software+Engineer;AI+%26+Engineer;LLM+Engineer;NLP+Engineer;Data+Scientist" alt="Typing SVG" />
   </a>
 </p>
 
